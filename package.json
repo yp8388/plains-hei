@@ -1,0 +1,33 @@
+{
+  "name": "plains-hei",
+  "version": "1.0.0",
+  "description": "GitHub项目会议纪要生成器",
+  "main": "index.js",
+  "bin": {
+    "plains-hei": "index.js"
+  },
+  "scripts": {
+    "test": "jest",
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "github",
+    "meeting-notes",
+    "automation",
+    "productivity"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "octokit": "^3.1.0",
+    "inquirer": "^9.2.0",
+    "chalk": "^5.3.0",
+    "figlet": "^1.7.0",
+    "dotenv": "^16.3.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
